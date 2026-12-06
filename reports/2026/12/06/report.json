@@ -1,0 +1,941 @@
+{
+  "date": "2026-12-06",
+  "findings": [
+    {
+      "type": "news",
+      "title": "Microsoft Azure API Management Elevation of Privilege",
+      "threat_score": 10,
+      "cve": "CVE-2026-139934",
+      "cvss": "9.8",
+      "affected_technology": "Microsoft Azure API Management (APIM)",
+      "summary": "An incorrect authorization flaw allows unauthorized network attackers to elevate their privileges.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "Ping Identity PingIDM Privilege Escalation and RCE",
+      "threat_score": 10,
+      "cve": "CVE-2026-80325, CVE-2026-80326",
+      "cvss": "9.3",
+      "affected_technology": "Ping Identity PingIDM",
+      "summary": "Two critical vulnerabilities allow authenticated users to bypass access controls or execute arbitrary scripts on the server.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "Check Point Management Servers Authentication Bypass",
+      "threat_score": 10,
+      "cve": "CVE-2026-16232",
+      "cvss": "9.3",
+      "affected_technology": "Check Point Multi-Domain and Quantum Security Management",
+      "summary": "An authentication bypass in the SmartConsole login process allows unauthenticated remote attackers to gain full administrative privileges.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "Drupal Core Site Takeover Flaws",
+      "threat_score": 10,
+      "cve": "CVE-2026-132165, CVE-2026-136716",
+      "cvss": "9.8",
+      "affected_technology": "Drupal Core",
+      "summary": "Two critical vulnerabilities in Drupal core allow for remote code execution and access bypass, leading to full site takeover.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "Acronis Backup Plugin Information Disclosure",
+      "threat_score": 9,
+      "cve": "CVE-2026-87887",
+      "cvss": "7.5",
+      "affected_technology": "Acronis Backup for Plesk and cPanel & WHM",
+      "summary": "Improper authorization in Acronis Backup plugins leads to the disclosure of sensitive information.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "update",
+      "title": "VMware vCenter Authentication Bypass",
+      "threat_score": 9,
+      "cve": "CVE-2026-123890",
+      "cvss": "9.8",
+      "affected_technology": "VMware Telco Cloud Infrastructure and Platform, vCenter",
+      "summary": "A critical authentication bypass in the VMware Directory Service allows network attackers to gain unauthorized access.",
+      "first_seen_at": "2026-11-20",
+      "previous_threat_score": 9,
+      "previous_report": "2026-11-20",
+      "whats_new": "Added to CISA KEV on 2026-11-20 and SSVC exploitation updated to active."
+    },
+    {
+      "type": "news",
+      "title": "HPE Central On-Premises Hard-Coded Credentials",
+      "threat_score": 9,
+      "cve": "CVE-2026-137285, CVE-2026-137286, CVE-2026-137294",
+      "cvss": "10",
+      "affected_technology": "HPE Networking Central On-Premises (COP)",
+      "summary": "Multiple vulnerabilities involving hard-coded credentials allow unauthenticated remote attackers to gain administrative access or disclose sensitive information.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "JetBrains TeamCity Build Agent Hijack",
+      "threat_score": 8,
+      "cve": "CVE-2026-136858",
+      "cvss": "9.1",
+      "affected_technology": "JetBrains TeamCity",
+      "summary": "An authentication bypass during agent registration allows attackers to take over authorized build agents.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "Veeam Service Provider Console Critical Flaws",
+      "threat_score": 8,
+      "cve": "CVE-2026-58072, CVE-2026-58073",
+      "cvss": "9.5",
+      "affected_technology": "Veeam Service Provider Console",
+      "summary": "Two critical vulnerabilities allow for arbitrary file writes leading to RCE and unauthenticated credential theft via agent impersonation.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "vBulletin Unauthenticated RCE (vBulletin2Shell)",
+      "threat_score": 8,
+      "cve": "CVE-2026-137330",
+      "cvss": "9.8",
+      "affected_technology": "vBulletin",
+      "summary": "A PHP object injection vulnerability in BBCode attachment settings allows unauthenticated remote code execution.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "WP Rocket Path Traversal RCE",
+      "threat_score": 8,
+      "cve": "CVE-2026-125812",
+      "cvss": "9.8",
+      "affected_technology": "WordPress WP Rocket plugin",
+      "summary": "A path traversal vulnerability in the WP Rocket plugin enables unauthenticated remote code execution.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "threat_score": 8,
+      "cve": "CVE-2026-137289, CVE-2026-137291, CVE-2026-137293, CVE-2026-137295, CVE-2026-137296",
+      "cvss": "9.8",
+      "affected_technology": "HPE Networking Central On-Premises (COP)",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "Linux Kernel IPv6 Firewall Bypass",
+      "threat_score": 7,
+      "cve": "CVE-2026-139281",
+      "cvss": "9.1",
+      "affected_technology": "Linux Kernel (netfilter)",
+      "summary": "An integer wrap in the nf_conntrack module allows crafted IPv6 packets to bypass firewall rules.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "HPE Central On-Premises Command Injection",
+      "threat_score": 7,
+      "cve": "CVE-2026-137288, CVE-2026-137297",
+      "cvss": "9.9",
+      "affected_technology": "HPE Networking Central On-Premises (COP)",
+      "summary": "Command injection vulnerabilities in the API and internal components allow attackers to execute arbitrary code on the underlying host.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "VMware vCenter Auth Bypass",
+      "threat_score": 6,
+      "cve": "CVE-2026-123903",
+      "cvss": "9.8",
+      "affected_technology": "VMware vCenter Server",
+      "summary": "An authentication bypass vulnerability in the VMware Directory Service allows unauthorized access to vCenter.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "HPE Central On-Premises PrivEsc and SSRF",
+      "threat_score": 6,
+      "cve": "CVE-2026-137287, CVE-2026-137290",
+      "cvss": "9.9",
+      "affected_technology": "HPE Networking Central On-Premises (COP)",
+      "summary": "Authenticated vulnerabilities allow low-privileged users to escalate privileges or perform server-side request forgery.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "HPE Central On-Premises CSRF",
+      "threat_score": 5,
+      "cve": "CVE-2026-137292",
+      "cvss": "9.3",
+      "affected_technology": "HPE Networking Central On-Premises (COP)",
+      "summary": "A cross-site request forgery vulnerability in the web management interface allows attackers to perform actions on behalf of authenticated users.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    },
+    {
+      "type": "news",
+      "title": "Docker Sandboxes AI Kit Credential Leak",
+      "threat_score": 4,
+      "cve": "CVE-2026-136998",
+      "cvss": "5.6",
+      "affected_technology": "Docker Sandboxes",
+      "summary": "A flaw in Docker Sandboxes allows malicious AI agent kit updates to steal provider API keys from developers.",
+      "first_seen_at": "2026-12-06",
+      "discovery_latency": "late"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2026-129243",
+      "product": "GeoServer",
+      "summary": "Service security rules can be bypassed using prefixed service names to perform restricted operations without a role check."
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "product": "Rejetto HFS",
+      "summary": "Predictable session-cookie signing keys allow remote attackers to forge administrator sessions and achieve RCE."
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "product": "GeoServer",
+      "summary": "Unauthenticated XML injection in the WFS GetFeatureById stored query can lead to RCE chains."
+    },
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab",
+      "summary": "Insufficient parameter sanitization in the AWV component allows unauthenticated blind command injection."
+    },
+    {
+      "cve": "CVE-2026-131914",
+      "product": "Idunno AntiCsrf",
+      "summary": "Deserialization of untrusted data in ASP.NET cookie validation allows remote unauthenticated RCE via object injection."
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "product": "Mitel MiCollab",
+      "summary": "Insufficient parameter validation in the AWV component allows unauthenticated XML injection leading to RCE."
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "product": "Mitel MiCollab",
+      "summary": "Improper authentication in the AWV component allows unauthenticated access to sensitive information."
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "product": "Mitel MiCollab",
+      "summary": "Improper handling of authentication in the AWV component allows unauthenticated attackers to bypass security checks."
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "product": "Mitel MiCollab",
+      "summary": "Insufficient file type validation in the AWV component allows unauthenticated arbitrary file upload."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 CMS",
+      "summary": "Raw error messages in the Form Framework disclose internal storage paths and temporary directories to users."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Insecure file permissions in various backup plugins allow local privilege escalation."
+    },
+    {
+      "cve": "CVE-2008-0166",
+      "product": "OpenSSL",
+      "summary": "Predictable random number generation in older Debian-based versions facilitates brute force attacks against keys."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "A heap buffer overflow in FrameDecoder.cpp can lead to remote code execution without user interaction."
+    },
+    {
+      "cve": "CVE-2026-124827",
+      "product": "Django",
+      "summary": "RasterField assignment allows server-side file writes at attacker-controlled locations, potentially leading to RCE."
+    },
+    {
+      "cve": "CVE-2026-143152",
+      "product": "Linux Kernel",
+      "summary": "Improper segment coalescing after a FIN packet can lead to TCP sequence number issues."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "A logic error in the video decoder leads to an out-of-bounds write and potential remote code execution."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Logic errors in multiple locations allow for remote escalation of privilege without user interaction."
+    },
+    {
+      "cve": "CVE-2026-98232",
+      "product": "Linux Kernel",
+      "summary": "Lack of MODE SENSE length validation in scsi_cdl_enable can allow malicious USB devices to gain root access."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "A race condition in the IP Multimedia Subsystem can lead to memory corruption and remote code execution."
+    },
+    {
+      "cve": "CVE-2026-118331",
+      "product": "Google Chrome",
+      "summary": "A use-after-free vulnerability in FileAPI allows remote code execution outside the sandbox via crafted HTML."
+    },
+    {
+      "cve": "CVE-2026-124286",
+      "product": "Erlang OTP",
+      "summary": "Improper verification of cryptographic signatures allows on-path attackers to impersonate servers in TLS 1.2."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Lack of organizer identity verification allows unauthenticated senders to insert forged calendar invitations."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Insufficient verification of iCalendar components allows unauthenticated senders to modify or cancel meetings."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "A null sender identity during iCalendar REPLY processing allows unauthenticated forgery of attendee responses."
+    },
+    {
+      "cve": "CVE-2026-49928",
+      "product": "Google Android",
+      "summary": "Integer overflows in multiple locations can lead to remote code execution via proximal or adjacent networks."
+    },
+    {
+      "cve": "CVE-2026-45530",
+      "product": "Google Android",
+      "summary": "Improper input validation in apex_manifest.cpp allows for local escalation of privilege."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "A memory corruption vulnerability allows for remote code execution."
+    },
+    {
+      "cve": "CVE-2026-21589",
+      "product": "Atlassian Data Center Products",
+      "summary": "An arbitrary file access vulnerability allows unauthenticated attackers to read specific files if the path is known."
+    },
+    {
+      "cve": "CVE-2026-73570",
+      "product": "Zimbra Collaboration",
+      "summary": "Improper sanitization of SNMP notifications allows unauthenticated RCE via crafted SMTP requests."
+    },
+    {
+      "cve": "CVE-2026-76504",
+      "product": "Cisco Catalyst SD-WAN Manager",
+      "summary": "Improper URI encoding handling allows unauthenticated remote attackers to bypass authentication and gain admin privileges."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 4,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/06/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-139934",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Microsoft Azure API Management Elevation of Privilege",
+      "summary": "An incorrect authorization flaw allows unauthorized network attackers to elevate their privileges.",
+      "facts": {
+        "kev_added": "2026-12-04",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 0.015,
+        "articles": [
+          "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Ping Identity PingIDM Privilege Escalation and RCE",
+      "summary": "Two critical vulnerabilities allow authenticated users to bypass access controls or execute arbitrary scripts on the server.",
+      "facts": {
+        "kev_added": "2026-12-04",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.3,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Ping Identity PingIDM Privilege Escalation and RCE",
+      "summary": "Two critical vulnerabilities allow authenticated users to bypass access controls or execute arbitrary scripts on the server.",
+      "facts": {
+        "kev_added": "2026-12-04",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.3,
+        "epss": 0.006,
+        "articles": []
+      }
+    },
+    {
+      "cve": "CVE-2026-16232",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Check Point Management Servers Authentication Bypass",
+      "summary": "An authentication bypass in the SmartConsole login process allows unauthenticated remote attackers to gain full administrative privileges.",
+      "facts": {
+        "kev_added": "2026-07-22",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.3,
+        "epss": 0.796,
+        "articles": [
+          "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+          "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
+          "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-132165",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Drupal Core Site Takeover Flaws",
+      "summary": "Two critical vulnerabilities in Drupal core allow for remote code execution and access bypass, leading to full site takeover.",
+      "facts": {
+        "kev_added": "2026-11-24",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 8.1,
+        "epss": 0.15,
+        "articles": [
+          "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+          "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+          "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+          "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+          "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+          "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-136716",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Drupal Core Site Takeover Flaws",
+      "summary": "Two critical vulnerabilities in Drupal core allow for remote code execution and access bypass, leading to full site takeover.",
+      "facts": {
+        "kev_added": "2026-11-27",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 0.056,
+        "articles": [
+          "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+          "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+          "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+          "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 9,
+      "title": "Acronis Backup Plugin Information Disclosure",
+      "summary": "Improper authorization in Acronis Backup plugins leads to the disclosure of sensitive information.",
+      "facts": {
+        "kev_added": "2026-12-03",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 7.5,
+        "epss": 0.018,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+          "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+          "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-123890",
+      "first_seen_at": "2026-11-20",
+      "threat_score": 9,
+      "title": "VMware vCenter Authentication Bypass",
+      "summary": "A critical authentication bypass in the VMware Directory Service allows network attackers to gain unauthorized access.",
+      "facts": {
+        "kev_added": "2026-11-20",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 0.049,
+        "articles": [
+          "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
+          "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
+          "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137285",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 9,
+      "title": "HPE Central On-Premises Hard-Coded Credentials",
+      "summary": "Multiple vulnerabilities involving hard-coded credentials allow unauthenticated remote attackers to gain administrative access or disclose sensitive information.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 10,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137286",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 9,
+      "title": "HPE Central On-Premises Hard-Coded Credentials",
+      "summary": "Multiple vulnerabilities involving hard-coded credentials allow unauthenticated remote attackers to gain administrative access or disclose sensitive information.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 10,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137294",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 9,
+      "title": "HPE Central On-Premises Hard-Coded Credentials",
+      "summary": "Multiple vulnerabilities involving hard-coded credentials allow unauthenticated remote attackers to gain administrative access or disclose sensitive information.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.1,
+        "epss": 0.008,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "JetBrains TeamCity Build Agent Hijack",
+      "summary": "An authentication bypass during agent registration allows attackers to take over authorized build agents.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.1,
+        "epss": 0.014,
+        "articles": [
+          "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+          "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+          "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "Veeam Service Provider Console Critical Flaws",
+      "summary": "Two critical vulnerabilities allow for arbitrary file writes leading to RCE and unauthenticated credential theft via agent impersonation.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9,
+        "epss": 0.005,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+          "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+          "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "Veeam Service Provider Console Critical Flaws",
+      "summary": "Two critical vulnerabilities allow for arbitrary file writes leading to RCE and unauthenticated credential theft via agent impersonation.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.5,
+        "epss": 0.003,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+          "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+          "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137330",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "vBulletin Unauthenticated RCE (vBulletin2Shell)",
+      "summary": "A PHP object injection vulnerability in BBCode attachment settings allows unauthenticated remote code execution.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "poc",
+        "cvss": 9.8,
+        "epss": 0.019,
+        "articles": [
+          "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+          "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-125812",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "WP Rocket Path Traversal RCE",
+      "summary": "A path traversal vulnerability in the WP Rocket plugin enables unauthenticated remote code execution.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0.073,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+          "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137289",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.8,
+        "epss": 0.008,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137291",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.3,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137293",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.3,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137295",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.1,
+        "epss": 0.008,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137296",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 8,
+      "title": "HPE Central On-Premises Authentication Bypass",
+      "summary": "Several flaws in the API and management interfaces allow unauthenticated remote attackers to bypass authentication controls.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9,
+        "epss": 0.008,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-139281",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 7,
+      "title": "Linux Kernel IPv6 Firewall Bypass",
+      "summary": "An integer wrap in the nf_conntrack module allows crafted IPv6 packets to bypass firewall rules.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.1,
+        "epss": 0.017,
+        "articles": [
+          "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+          "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137288",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 7,
+      "title": "HPE Central On-Premises Command Injection",
+      "summary": "Command injection vulnerabilities in the API and internal components allow attackers to execute arbitrary code on the underlying host.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.9,
+        "epss": 0.011,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137297",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 7,
+      "title": "HPE Central On-Premises Command Injection",
+      "summary": "Command injection vulnerabilities in the API and internal components allow attackers to execute arbitrary code on the underlying host.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 8.3,
+        "epss": 0.009,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 6,
+      "title": "VMware vCenter Auth Bypass",
+      "summary": "An authentication bypass vulnerability in the VMware Directory Service allows unauthorized access to vCenter.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0.207,
+        "articles": [
+          "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+          "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+          "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137287",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 6,
+      "title": "HPE Central On-Premises PrivEsc and SSRF",
+      "summary": "Authenticated vulnerabilities allow low-privileged users to escalate privileges or perform server-side request forgery.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.9,
+        "epss": 0.008,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137290",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 6,
+      "title": "HPE Central On-Premises PrivEsc and SSRF",
+      "summary": "Authenticated vulnerabilities allow low-privileged users to escalate privileges or perform server-side request forgery.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.6,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-137292",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 5,
+      "title": "HPE Central On-Premises CSRF",
+      "summary": "A cross-site request forgery vulnerability in the web management interface allows attackers to perform actions on behalf of authenticated users.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.3,
+        "epss": 0.007,
+        "articles": [
+          "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-136998",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 4,
+      "title": "Docker Sandboxes AI Kit Credential Leak",
+      "summary": "A flaw in Docker Sandboxes allows malicious AI agent kit updates to steal provider API keys from developers.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 5.6,
+        "epss": 0.003,
+        "articles": [
+          "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+          "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+        ]
+      }
+    }
+  ]
+}
