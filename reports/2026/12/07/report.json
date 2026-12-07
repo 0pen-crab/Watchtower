@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "findings": [
+    {
+      "type": "news",
+      "title": "Linux Kernel TCP Segment Coalescing Vulnerability",
+      "threat_score": 6,
+      "cve": "CVE-2026-143152",
+      "cvss": "9.8",
+      "affected_technology": "Linux Kernel",
+      "summary": "A vulnerability in the Linux kernel's TCP implementation allows incorrect sequence number advancement during segment coalescing after a FIN packet.",
+      "first_seen_at": "2026-12-07",
+      "discovery_latency": "early"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2026-61500",
+      "product": "rejetto hfs",
+      "summary": "Remote administrative access and RCE via session cookie forgery using a predictable signing key."
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "product": "geoserver geoserver",
+      "summary": "Unauthenticated XML injection in WFS GetFeatureById operation."
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "product": "geoserver geoserver",
+      "summary": "Authentication bypass for restricted service operations via prefixed service names."
+    },
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated blind command injection in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-131914",
+      "product": "Idunno AntiCsrf",
+      "summary": "Unauthenticated remote code execution via deserialization of untrusted data in ASP.NET."
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated XML injection in the AWV component leading to arbitrary command execution."
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthorized access to sensitive information in the AWV component via improper authentication."
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated authentication bypass in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 TYPO3 CMS",
+      "summary": "Information disclosure of server storage paths via raw error messages in the Form Framework."
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated arbitrary file upload in the AWV component due to insufficient validation."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Local privilege escalation due to insecure file permissions in various backup plugins."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "Remote code execution via heap buffer overflow in FrameDecoder.cpp."
+    },
+    {
+      "cve": "CVE-2026-124827",
+      "product": "djangoproject Django",
+      "summary": "Server-side file-write via RasterField assignment potentially leading to RCE."
+    },
+    {
+      "cve": "CVE-2026-124286",
+      "product": "Erlang OTP",
+      "summary": "TLS 1.2 handshake flaw allowing on-path attackers to impersonate servers."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "Remote code execution via out-of-bounds write in impeg2d_dec_i_mb_params."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Remote escalation of privilege via logic error leading to permission bypass."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "Remote code execution via race condition in the IP Multimedia Subsystem."
+    },
+    {
+      "cve": "CVE-2026-98232",
+      "product": "Linux Linux",
+      "summary": "Kernel stack buffer overflow in scsi_cdl_enable() via malicious USB devices."
+    },
+    {
+      "cve": "CVE-2026-118331",
+      "product": "Google Chrome",
+      "summary": "Use-after-free in FileAPI allowing remote code execution outside the sandbox."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar REQUEST organizer identities."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing unauthorized cancellation or modification of calendar meetings."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar REPLY attendee responses."
+    },
+    {
+      "cve": "CVE-2026-49928",
+      "product": "Google Android",
+      "summary": "Remote code execution via integer overflow leading to out-of-bounds write."
+    },
+    {
+      "cve": "CVE-2026-45530",
+      "product": "Google Android",
+      "summary": "Local escalation of privilege via permission bypass in ParseManifest."
+    },
+    {
+      "cve": "CVE-2026-145767",
+      "product": "Edimax BR-6288ACL",
+      "summary": "Remote command injection via the submit-url argument in formAccept."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution via memory corruption in Exchange software."
+    },
+    {
+      "cve": "CVE-2026-21589",
+      "product": "Atlassian Data Center products",
+      "summary": "Unauthenticated arbitrary file access to specific files in the web application root."
+    },
+    {
+      "cve": "CVE-2026-73570",
+      "product": "Zimbra Collaboration",
+      "summary": "Unauthenticated remote code execution via improper sanitization of SNMP notifications."
+    },
+    {
+      "cve": "CVE-2026-76504",
+      "product": "Cisco Catalyst SD-WAN Manager",
+      "summary": "Unauthenticated admin access via URI encoding bypass in API session authentication."
+    },
+    {
+      "cve": "CVE-2026-133968",
+      "product": "Project-MONIA MONAI Label",
+      "summary": "Directory traversal leading to remote code execution via the image parameter."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 0,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/07/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-143152",
+      "first_seen_at": "2026-12-07",
+      "threat_score": 6,
+      "title": "Linux Kernel TCP Segment Coalescing Vulnerability",
+      "summary": "A vulnerability in the Linux kernel's TCP implementation allows incorrect sequence number advancement during segment coalescing after a FIN packet.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 9.8,
+        "epss": 0.012,
+        "articles": []
+      }
+    }
+  ]
+}
