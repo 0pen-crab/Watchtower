@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-08",
+  "findings": [
+    {
+      "type": "news",
+      "title": "Microsoft Exchange Server Spoofing Zero-Day",
+      "threat_score": 10,
+      "cve": "CVE-2026-145693, CVE-2026-42897",
+      "cvss": "9.3",
+      "affected_technology": "Microsoft Exchange Server",
+      "summary": "A cross-site scripting vulnerability in Microsoft Exchange Server allows unauthorized network attackers to perform spoofing.",
+      "first_seen_at": "2026-12-08",
+      "discovery_latency": "early"
+    },
+    {
+      "type": "news",
+      "title": "TeamViewer Client RCE Chain",
+      "threat_score": 9,
+      "cve": "CVE-2026-125690",
+      "cvss": "10",
+      "affected_technology": "TeamViewer Android SDK and Assist AR",
+      "summary": "A chain of vulnerabilities in TeamViewer clients allows an unauthenticated attacker to achieve remote code execution.",
+      "first_seen_at": "2026-12-08",
+      "discovery_latency": "early"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2026-61500",
+      "product": "rejetto hfs",
+      "summary": "Remote administrative access and RCE via session forgery using predictable signing keys."
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "product": "geoserver geoserver",
+      "summary": "Unauthenticated XML injection in WFS GetFeatureById operation."
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "product": "geoserver geoserver",
+      "summary": "Bypass of service security rules via prefixed service names."
+    },
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated blind command injection in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "product": "Ping Identity PingIDM",
+      "summary": "Privilege escalation via improper preservation of permissions during object copying."
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated XML injection leading to arbitrary command execution in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthorized access to sensitive information in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated authentication bypass in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 TYPO3 CMS",
+      "summary": "Information disclosure of server storage paths via raw error messages in the Form Framework."
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated arbitrary file upload in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Local privilege escalation due to insecure file permissions in various backup plugins."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "Remote code execution via heap buffer overflow in FrameDecoder.cpp."
+    },
+    {
+      "cve": "CVE-2026-124827",
+      "product": "djangoproject Django",
+      "summary": "Server-side file-write via RasterField assignment potentially leading to RCE."
+    },
+    {
+      "cve": "CVE-2026-134401",
+      "product": "Google Chrome",
+      "summary": "Remote code execution outside the sandbox via improper input validation in Variations."
+    },
+    {
+      "cve": "CVE-2026-129817",
+      "product": "Apache Submarine",
+      "summary": "Bypass of API authentication rules in all versions (project retired)."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "Remote code execution via out-of-bounds write in impeg2d_dec_i_mb_params."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Remote escalation of privilege via logic error in permission checks."
+    },
+    {
+      "cve": "CVE-2026-137843",
+      "product": "Zimbra ZCS",
+      "summary": "Authorization vulnerability allowing granting of loginAs mailbox delegation rights."
+    },
+    {
+      "cve": "CVE-2026-98232",
+      "product": "Linux Linux",
+      "summary": "Root access via malicious USB devices due to lack of MODE SENSE length validation in scsi_cdl_enable()."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "Remote code execution via race condition in IP Multimedia Subsystem."
+    },
+    {
+      "cve": "CVE-2026-118331",
+      "product": "Google Chrome",
+      "summary": "Remote code execution outside the sandbox via use-after-free in FileAPI."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra ZCS",
+      "summary": "Authentication bypass allowing forged iCalendar REQUEST organizer identity."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra ZCS",
+      "summary": "Authentication bypass allowing forged iCalendar CANCEL/REQUEST organizer identity."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra ZCS",
+      "summary": "Authentication bypass allowing forged iCalendar REPLY attendee responses."
+    },
+    {
+      "cve": "CVE-2026-49928",
+      "product": "Google Android",
+      "summary": "Remote code execution via integer overflow leading to out-of-bounds write."
+    },
+    {
+      "cve": "CVE-2026-125686",
+      "product": "TeamViewer",
+      "summary": "Local privilege escalation to SYSTEM via untrusted pointer dereference in the audio driver."
+    },
+    {
+      "cve": "CVE-2026-45530",
+      "product": "Google Android",
+      "summary": "Local escalation of privilege via improper input validation in ParseManifest."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution via memory corruption."
+    },
+    {
+      "cve": "CVE-2022-42475",
+      "product": "Fortinet FortiOS/FortiProxy",
+      "summary": "Remote unauthenticated RCE via heap-based buffer overflow in SSL-VPN."
+    },
+    {
+      "cve": "CVE-2026-35616",
+      "product": "Fortinet FortiClientEMS",
+      "summary": "Unauthenticated RCE via improper access control."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 3,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/08/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-145693",
+      "first_seen_at": "2026-12-08",
+      "threat_score": 10,
+      "title": "Microsoft Exchange Server Spoofing Zero-Day",
+      "summary": "A cross-site scripting vulnerability in Microsoft Exchange Server allows unauthorized network attackers to perform spoofing.",
+      "facts": {
+        "kev_added": "2026-12-07",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.3,
+        "epss": 0,
+        "articles": [
+          "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "first_seen_at": "2026-12-08",
+      "threat_score": 10,
+      "title": "Microsoft Exchange Server Spoofing Zero-Day",
+      "summary": "A cross-site scripting vulnerability in Microsoft Exchange Server allows unauthorized network attackers to perform spoofing.",
+      "facts": {
+        "kev_added": "2026-05-15",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 8.1,
+        "epss": 0.58,
+        "articles": [
+          "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-125690",
+      "first_seen_at": "2026-12-08",
+      "threat_score": 9,
+      "title": "TeamViewer Client RCE Chain",
+      "summary": "A chain of vulnerabilities in TeamViewer clients allows an unauthenticated attacker to achieve remote code execution.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 10,
+        "epss": 0,
+        "articles": [
+          "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+          "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        ]
+      }
+    }
+  ]
+}
