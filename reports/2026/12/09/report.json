@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-09",
+  "findings": [
+    {
+      "type": "news",
+      "title": "Linux Kernel TCP Port Hijacking",
+      "threat_score": 6,
+      "cve": "CVE-2026-143532",
+      "cvss": "7.8",
+      "affected_technology": "Linux Kernel",
+      "summary": "A vulnerability in the Linux kernel's TCP SO_REUSEPORT bind cache can allow a conflicting socket to be admitted.",
+      "first_seen_at": "2026-12-09",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": ".NET Framework Remote Code Execution",
+      "threat_score": 6,
+      "cve": "CVE-2026-142748",
+      "cvss": "9.8",
+      "affected_technology": ".NET Framework (3.5, 4.6.2, 4.7, 4.7.1, 4.7.2)",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "first_seen_at": "2026-12-09",
+      "discovery_latency": "early"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2021-34473",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently being exploited in the wild."
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently being exploited in the wild."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "Memory corruption vulnerability allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "product": "Rejetto HFS",
+      "summary": "Session forgery via predictable signing keys leading to administrative access and RCE."
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "product": "GeoServer",
+      "summary": "Unauthenticated XML injection in WFS GetFeatureById."
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "product": "GeoServer",
+      "summary": "Service security rule bypass via prefixed service names."
+    },
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated blind command injection in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated XML injection allowing arbitrary command execution."
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthorized access to sensitive information via improper authentication."
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated authentication bypass in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 CMS",
+      "summary": "Information disclosure of storage paths via raw error messages in the Form Framework."
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated arbitrary file upload due to insufficient validation."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Local privilege escalation due to insecure file permissions in various plugins."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "Heap buffer overflow in FrameDecoder allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-124827",
+      "product": "Django",
+      "summary": "Server-side file-write via RasterField assignment potentially leading to RCE."
+    },
+    {
+      "cve": "CVE-2026-135202",
+      "product": "WP connect Plugins",
+      "summary": "Supply chain attack involving backdoored WordPress plugins."
+    },
+    {
+      "cve": "CVE-2026-118148",
+      "product": "Microsoft Windows",
+      "summary": "Active Directory Domain Services elevation of privilege vulnerability."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "Out-of-bounds write in video decoder allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Permission bypass allowing remote escalation of privilege."
+    },
+    {
+      "cve": "CVE-2026-120164",
+      "product": "SAP Kyma API Gateway",
+      "summary": "Authorization bypass allowing unauthenticated access to protected functionality."
+    },
+    {
+      "cve": "CVE-2026-129558",
+      "product": "Hitachi JP1/IT Desktop Management 2",
+      "summary": "Stack-based buffer overflow vulnerability."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "Memory corruption in IP Multimedia Subsystem allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-118331",
+      "product": "Google Chrome",
+      "summary": "Use-after-free in FileAPI allowing remote code execution outside the sandbox."
+    },
+    {
+      "cve": "CVE-2026-120171",
+      "product": "SAP Commerce Cloud (yForms)",
+      "summary": "Missing authorization check allowing unauthenticated external access to components."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar REQUEST organizer identity."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar CANCEL/REQUEST organizer identity."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar REPLY attendee responses."
+    },
+    {
+      "cve": "CVE-2026-49928",
+      "product": "Google Android",
+      "summary": "Integer overflow leading to out-of-bounds write and remote code execution."
+    },
+    {
+      "cve": "CVE-2026-125686",
+      "product": "TeamViewer",
+      "summary": "Local privilege escalation via untrusted pointer dereference in the audio driver."
+    },
+    {
+      "cve": "CVE-2026-45530",
+      "product": "Google Android",
+      "summary": "Permission bypass in apex_manifest allowing local escalation of privilege."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 1,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/09/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-143532",
+      "first_seen_at": "2026-12-09",
+      "threat_score": 6,
+      "title": "Linux Kernel TCP Port Hijacking",
+      "summary": "A vulnerability in the Linux kernel's TCP SO_REUSEPORT bind cache can allow a conflicting socket to be admitted.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 7.8,
+        "epss": 0.004,
+        "articles": [
+          "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "first_seen_at": "2026-12-09",
+      "threat_score": 6,
+      "title": ".NET Framework Remote Code Execution",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0,
+        "articles": []
+      }
+    }
+  ]
+}
