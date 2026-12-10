@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-10",
+  "findings": [
+    {
+      "type": "update",
+      "title": ".NET Framework 'NemesIIS' RCE",
+      "threat_score": 10,
+      "cve": "CVE-2026-142748",
+      "cvss": "9.8",
+      "affected_technology": "Microsoft .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "first_seen_at": "2026-12-09",
+      "previous_threat_score": 6,
+      "previous_report": "2026-12-09",
+      "whats_new": "Added to CISA KEV on 2026-12-09 and public PoC appeared."
+    },
+    {
+      "type": "news",
+      "title": "Ivanti ITSM Remote Code Execution",
+      "threat_score": 9,
+      "cve": "CVE-2026-126124",
+      "cvss": "10",
+      "affected_technology": "Ivanti IT Service Management (On-Prem and Cloud)",
+      "summary": "Deserialization of untrusted data allows a remote unauthenticated attacker to achieve remote code execution.",
+      "first_seen_at": "2026-12-10",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "Windows HTTP.sys 'IIS2Bleed'",
+      "threat_score": 7,
+      "cve": "CVE-2026-145705",
+      "cvss": "7.5",
+      "affected_technology": "Microsoft Windows 10 (Version 1809, 21H2)",
+      "summary": "An out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose sensitive information over a network.",
+      "first_seen_at": "2026-12-10",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "Ivanti Virtual Traffic Manager Authentication Bypass",
+      "threat_score": 6,
+      "cve": "CVE-2026-141275",
+      "cvss": "9.8",
+      "affected_technology": "Ivanti Virtual Traffic Manager",
+      "summary": "A missing authentication flaw allows remote attackers to gain full administrative access to the application.",
+      "first_seen_at": "2026-12-10",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "news",
+      "title": "SAP Critical Authorization Bypasses in Kyma and Commerce Cloud",
+      "threat_score": 6,
+      "cve": "CVE-2026-120164, CVE-2026-120171",
+      "cvss": "10",
+      "affected_technology": "SAP BTP Kyma Runtime (API Gateway) and SAP Commerce Cloud (yForms)",
+      "summary": "Two critical authorization flaws allow unauthenticated attackers to access protected functionality or modify content in SAP environments.",
+      "first_seen_at": "2026-12-10",
+      "discovery_latency": "on-time"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2021-34473",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently being exploited in the wild."
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently being exploited in the wild."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "Memory corruption vulnerability allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "product": "Rejetto HFS",
+      "summary": "Session forgery via predictable signing key allowing administrative access and RCE."
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "product": "Ping Identity PingIDM",
+      "summary": "Incorrect permission assignment allowing authenticated users to execute arbitrary scripts."
+    },
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated blind command injection in the AWV component."
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "product": "Mitel MiCollab",
+      "summary": "Unauthenticated XML injection allowing arbitrary command execution."
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "product": "Mitel MiCollab",
+      "summary": "Improper authentication allowing unauthorized access to sensitive information."
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "product": "Mitel MiCollab",
+      "summary": "Authentication bypass allowing unauthorized actions within the application."
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "product": "Mitel MiCollab",
+      "summary": "Insufficient file type validation allowing unauthenticated arbitrary file upload."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 CMS",
+      "summary": "Information disclosure of storage paths via raw error messages in the Form Framework."
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "product": "WhatsApp for Android",
+      "summary": "Incomplete validation of ad-reply URLs allowing IP address disclosure."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Local privilege escalation due to insecure file permissions in various plugins."
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "product": "Linux Kernel",
+      "summary": "Use-after-free vulnerability in bpf reuseport cBPF programs."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "Heap buffer overflow in FrameDecoder allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-142393",
+      "product": "Ivanti Virtual Traffic Manager",
+      "summary": "OS command injection allowing authenticated admins to achieve RCE."
+    },
+    {
+      "cve": "CVE-2026-133164",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Pre-authentication heap overflow in iked allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-142511",
+      "product": "WatchGuard System Manager",
+      "summary": "Missing authentication in agent interface allowing configuration modification."
+    },
+    {
+      "cve": "CVE-2026-145650",
+      "product": "pnpm",
+      "summary": "Path traversal via manifest version string allowing arbitrary file overwrite."
+    },
+    {
+      "cve": "CVE-2026-124275",
+      "product": "Kubernetes",
+      "summary": "Data race in JSONPath evaluator allowing authenticated RCE via CustomResourceDefinition."
+    },
+    {
+      "cve": "CVE-2026-93887",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Pre-authentication heap overflow in IKEv2 EAP-MSCHAPv2 allowing RCE."
+    },
+    {
+      "cve": "CVE-2026-129183",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Stack buffer overflow in Management Server connection allowing RCE."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "Out-of-bounds write due to logic error allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Permission bypass allowing remote escalation of privilege."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "Race condition in IP Multimedia Subsystem allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-129093",
+      "product": "WatchGuard System Manager",
+      "summary": "Improper authentication allowing unauthenticated privileged actions on the server."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged iCalendar invitations."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing unauthorized modification of calendar meetings."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allowing forged attendee responses to meetings."
+    },
+    {
+      "cve": "CVE-2026-49928",
+      "product": "Google Android",
+      "summary": "Integer overflow leading to out-of-bounds write and remote code execution."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 4,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/10/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-142748",
+      "first_seen_at": "2026-12-09",
+      "threat_score": 10,
+      "title": ".NET Framework 'NemesIIS' RCE",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "facts": {
+        "kev_added": "2026-12-09",
+        "poc": true,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0.092,
+        "articles": [
+          "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+          "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+          "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+          "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+          "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-126124",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 9,
+      "title": "Ivanti ITSM Remote Code Execution",
+      "summary": "Deserialization of untrusted data allows a remote unauthenticated attacker to achieve remote code execution.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 10,
+        "epss": 0.03,
+        "articles": [
+          "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+          "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+          "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+          "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 7,
+      "title": "Windows HTTP.sys 'IIS2Bleed'",
+      "summary": "An out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose sensitive information over a network.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 7.5,
+        "epss": 0.013,
+        "articles": [
+          "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+          "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-141275",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 6,
+      "title": "Ivanti Virtual Traffic Manager Authentication Bypass",
+      "summary": "A missing authentication flaw allows remote attackers to gain full administrative access to the application.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0.051,
+        "articles": [
+          "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+          "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-120164",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 6,
+      "title": "SAP Critical Authorization Bypasses in Kyma and Commerce Cloud",
+      "summary": "Two critical authorization flaws allow unauthenticated attackers to access protected functionality or modify content in SAP environments.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 10,
+        "epss": 0.012,
+        "articles": [
+          "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+          "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+          "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-120171",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 6,
+      "title": "SAP Critical Authorization Bypasses in Kyma and Commerce Cloud",
+      "summary": "Two critical authorization flaws allow unauthenticated attackers to access protected functionality or modify content in SAP environments.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": null,
+        "cvss": 10,
+        "epss": 0.006,
+        "articles": [
+          "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+          "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+          "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+        ]
+      }
+    }
+  ]
+}
