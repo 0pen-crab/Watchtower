@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-12",
+  "findings": [
+    {
+      "type": "update",
+      "title": ".NET Framework 'NemesIIS' RCE",
+      "threat_score": 10,
+      "cve": "CVE-2026-142748",
+      "cvss": "9.8",
+      "affected_technology": "Microsoft .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "first_seen_at": "2026-12-09",
+      "previous_threat_score": 10,
+      "previous_report": "2026-12-11",
+      "whats_new": "Rapid7 reports detecting NemesIIS web shells on day zero."
+    },
+    {
+      "type": "update",
+      "title": "F5 BIG-IP APM RCE",
+      "threat_score": 10,
+      "cve": "CVE-2026-145717",
+      "cvss": "9.8",
+      "affected_technology": "F5 BIG-IP APM",
+      "summary": "An unauthenticated remote attacker can execute arbitrary code on the Traffic Management Microkernel (TMM) when VDI profiles are configured.",
+      "first_seen_at": "2026-12-11",
+      "previous_threat_score": 10,
+      "previous_report": "2026-12-11",
+      "whats_new": "BleepingComputer reports F5 warns the flaw is being exploited in attacks."
+    },
+    {
+      "type": "update",
+      "title": "Microsoft IIS Remote Code Execution",
+      "threat_score": 10,
+      "cve": "CVE-2026-105519",
+      "cvss": "8.1",
+      "affected_technology": "Microsoft IIS (Windows 10 Version 1607, 1809)",
+      "summary": "An improper resolution of path equivalence in Microsoft IIS allows an unauthorized attacker to execute code over a network.",
+      "first_seen_at": "2026-12-11",
+      "previous_threat_score": 10,
+      "previous_report": "2026-12-11",
+      "whats_new": "The Hacker News and SecurityWeek report Microsoft released an emergency out-of-band fix for this actively exploited flaw."
+    },
+    {
+      "type": "update",
+      "title": "Microsoft Exchange Server Spoofing",
+      "threat_score": 10,
+      "cve": "CVE-2026-145693",
+      "cvss": "9.3",
+      "affected_technology": "Microsoft Exchange Server Subscription Edition RTM",
+      "summary": "A cross-site scripting vulnerability in Microsoft Exchange Server allows unauthorized network attackers to perform spoofing.",
+      "first_seen_at": "2026-12-08",
+      "previous_threat_score": 10,
+      "previous_report": "2026-12-08",
+      "whats_new": "The Hacker News reports CISA warnings that hackers are exploiting this flaw to target email accounts."
+    },
+    {
+      "type": "news",
+      "title": "Vite RCE via Virtual Modules",
+      "threat_score": 10,
+      "cve": "CVE-2026-140097",
+      "cvss": "9.1",
+      "affected_technology": "vitejs vite, vite-plus",
+      "summary": "A remote unauthenticated attacker can achieve remote code execution on network-exposed Vite development servers.",
+      "first_seen_at": "2026-12-12",
+      "discovery_latency": "on-time"
+    },
+    {
+      "type": "update",
+      "title": "Azure API Management Elevation of Privilege",
+      "threat_score": 10,
+      "cve": "CVE-2026-139934",
+      "cvss": "9.8",
+      "affected_technology": "Microsoft Azure API Management (APIM)",
+      "summary": "An incorrect authorization flaw allows unauthorized network attackers to elevate their privileges.",
+      "first_seen_at": "2026-12-06",
+      "previous_threat_score": 10,
+      "previous_report": "2026-12-06",
+      "whats_new": "Added to CISA KEV on 2026-12-04 and reported as exploited by BleepingComputer."
+    },
+    {
+      "type": "update",
+      "title": "Palo Alto Networks PAN-OS SAML Flaw",
+      "threat_score": 9,
+      "cve": "CVE-2026-0342",
+      "cvss": "8.3",
+      "affected_technology": "Palo Alto Networks PAN-OS, Cloud NGFW",
+      "summary": "An improper signature validation vulnerability in the SAML authentication feature allows unauthenticated attackers to disrupt firewalls or make unauthorized internal requests.",
+      "first_seen_at": "2026-12-11",
+      "previous_threat_score": 9,
+      "previous_report": "2026-12-11",
+      "whats_new": "SecurityWeek reports that Palo Alto firewalls are being actively targeted via this vulnerability."
+    },
+    {
+      "type": "update",
+      "title": "Windows HTTP.sys 'IIS2Bleed'",
+      "threat_score": 8,
+      "cve": "CVE-2026-145705",
+      "cvss": "7.5",
+      "affected_technology": "Windows HTTP.sys (Windows 10 Version 1809, 21H2)",
+      "summary": "An out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose sensitive information over a network.",
+      "first_seen_at": "2026-12-10",
+      "previous_threat_score": 8,
+      "previous_report": "2026-12-11",
+      "whats_new": "The Hacker News reports that hackers have begun probing for this flaw."
+    },
+    {
+      "type": "news",
+      "title": "Apache HTTP Server mod_ssl UAF",
+      "threat_score": 6,
+      "cve": "CVE-2026-130807",
+      "cvss": "9.8",
+      "affected_technology": "Apache HTTP Server",
+      "summary": "A use-after-free vulnerability in mod_ssl can lead to a process crash or potential remote code execution.",
+      "first_seen_at": "2026-12-12",
+      "discovery_latency": "late"
+    }
+  ],
+  "noted": [
+    {
+      "cve": "CVE-2021-34473",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently exploited in the wild."
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "product": "Microsoft Exchange Server",
+      "summary": "Remote code execution vulnerability currently exploited in the wild."
+    },
+    {
+      "cve": "CVE-2020-0688",
+      "product": "Microsoft Exchange Server",
+      "summary": "Memory corruption vulnerability allowing remote code execution."
+    },
+    {
+      "cve": "CVE-2026-56164",
+      "product": "Microsoft SharePoint Server",
+      "summary": "Missing authentication allows unauthorized users to elevate privileges over a network."
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "product": "rejetto hfs",
+      "summary": "Predictable signing keys allow session forgery and remote code execution."
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "product": "Ping Identity PingIDM",
+      "summary": "Improper preservation of permissions allows lower privileged users to bypass access controls."
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "product": "WhatsApp for Android",
+      "summary": "Incomplete validation of ad-reply URLs can reveal a target's IP address."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "product": "TYPO3 CMS",
+      "summary": "Information disclosure in the form framework reveals server storage paths."
+    },
+    {
+      "cve": "CVE-2026-87886",
+      "product": "Acronis Backup",
+      "summary": "Insecure file permissions allow local privilege escalation."
+    },
+    {
+      "cve": "CVE-2026-58868",
+      "product": "Google Android",
+      "summary": "Heap buffer overflow in FrameDecoder allows remote code execution without user interaction."
+    },
+    {
+      "cve": "CVE-2026-142393",
+      "product": "Ivanti Virtual Traffic Manager",
+      "summary": "OS command injection allows authenticated admins to achieve remote code execution."
+    },
+    {
+      "cve": "CVE-2026-93646",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authorization bypass in OnlyOffice integration allows remote code execution."
+    },
+    {
+      "cve": "CVE-2026-133164",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Pre-authentication heap overflow in iked allows remote code execution."
+    },
+    {
+      "cve": "CVE-2026-142511",
+      "product": "WatchGuard System Manager",
+      "summary": "Missing authentication in the agent interface allows remote configuration modification."
+    },
+    {
+      "cve": "CVE-2026-124275",
+      "product": "Kubernetes",
+      "summary": "Data race in JSONPath evaluator allows authenticated users to execute arbitrary code."
+    },
+    {
+      "cve": "CVE-2026-93887",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Pre-authentication heap overflow in IKEv2 EAP-MSCHAPv2 allows remote code execution."
+    },
+    {
+      "cve": "CVE-2026-111182",
+      "product": "orjson",
+      "summary": "Non-cryptographic hash collisions allow JSON key substitution."
+    },
+    {
+      "cve": "CVE-2026-129183",
+      "product": "WatchGuard Fireware OS",
+      "summary": "Stack buffer overflow in Management Server connection allows remote code execution."
+    },
+    {
+      "cve": "CVE-2026-59024",
+      "product": "Google Android",
+      "summary": "Out-of-bounds write in impeg2d allows remote code execution without user interaction."
+    },
+    {
+      "cve": "CVE-2026-58897",
+      "product": "Google Android",
+      "summary": "Logic error allows remote escalation of privilege without user interaction."
+    },
+    {
+      "cve": "CVE-2026-59039",
+      "product": "Google Android",
+      "summary": "Race condition in IP Multimedia Subsystem allows remote code execution without user interaction."
+    },
+    {
+      "cve": "CVE-2026-111186",
+      "product": "orjson",
+      "summary": "Heap buffer overflow when serializing mixed arrays can lead to crashes or data disclosure."
+    },
+    {
+      "cve": "CVE-2026-120506",
+      "product": "orjson",
+      "summary": "Out-of-bounds write in the compact serializer allows remote code execution."
+    },
+    {
+      "cve": "CVE-2026-111189",
+      "product": "orjson",
+      "summary": "Use-after-free read when decoding released memoryviews can disclose data."
+    },
+    {
+      "cve": "CVE-2026-143204",
+      "product": "Linux Kernel",
+      "summary": "Buggy transitions between ehash and lhash2 in TCP can lead to privilege escalation."
+    },
+    {
+      "cve": "CVE-2026-143466",
+      "product": "Linux Kernel",
+      "summary": "Vulnerabilities in IPV6_ADDRFORM can lead to privilege escalation."
+    },
+    {
+      "cve": "CVE-2026-129093",
+      "product": "WatchGuard System Manager",
+      "summary": "Authentication bypass allows unauthenticated users to perform privileged actions."
+    },
+    {
+      "cve": "CVE-2026-93629",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allows unauthenticated senders to forge calendar invitations."
+    },
+    {
+      "cve": "CVE-2026-93627",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allows unauthenticated senders to modify or cancel meetings."
+    },
+    {
+      "cve": "CVE-2026-93628",
+      "product": "Zimbra Collaboration Suite",
+      "summary": "Authentication bypass allows unauthenticated senders to forge attendee responses."
+    }
+  ],
+  "source_coverage": {
+    "total": 21,
+    "checked": 21,
+    "with_findings": 4,
+    "unreachable": [],
+    "degraded": []
+  },
+  "full_report": "reports/2026/12/12/report.md",
+  "index": [
+    {
+      "cve": "CVE-2026-142748",
+      "first_seen_at": "2026-12-09",
+      "threat_score": 10,
+      "title": ".NET Framework 'NemesIIS' RCE",
+      "summary": "Improper control of code generation in the .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "facts": {
+        "kev_added": "2026-12-09",
+        "poc": true,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 1.0,
+        "articles": [
+          "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+          "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+          "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+          "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+          "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+          "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+          "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+          "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+          "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "first_seen_at": "2026-12-11",
+      "threat_score": 10,
+      "title": "F5 BIG-IP APM RCE",
+      "summary": "An unauthenticated remote attacker can execute arbitrary code on the Traffic Management Microkernel (TMM) when VDI profiles are configured.",
+      "facts": {
+        "kev_added": "2026-12-09",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 0.125,
+        "articles": [
+          "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+          "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "first_seen_at": "2026-12-11",
+      "threat_score": 10,
+      "title": "Microsoft IIS Remote Code Execution",
+      "summary": "An improper resolution of path equivalence in Microsoft IIS allows an unauthorized attacker to execute code over a network.",
+      "facts": {
+        "kev_added": "2026-12-10",
+        "poc": true,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 8.1,
+        "epss": 0.095,
+        "articles": [
+          "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-145693",
+      "first_seen_at": "2026-12-08",
+      "threat_score": 10,
+      "title": "Microsoft Exchange Server Spoofing",
+      "summary": "A cross-site scripting vulnerability in Microsoft Exchange Server allows unauthorized network attackers to perform spoofing.",
+      "facts": {
+        "kev_added": "2026-12-07",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.3,
+        "epss": 0.238,
+        "articles": [
+          "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "first_seen_at": "2026-12-12",
+      "threat_score": 10,
+      "title": "Vite RCE via Virtual Modules",
+      "summary": "A remote unauthenticated attacker can achieve remote code execution on network-exposed Vite development servers.",
+      "facts": {
+        "kev_added": "2026-12-11",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.1,
+        "epss": 0.023,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "first_seen_at": "2026-12-06",
+      "threat_score": 10,
+      "title": "Azure API Management Elevation of Privilege",
+      "summary": "An incorrect authorization flaw allows unauthorized network attackers to elevate their privileges.",
+      "facts": {
+        "kev_added": "2026-12-04",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 9.8,
+        "epss": 0.097,
+        "articles": [
+          "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+          "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "first_seen_at": "2026-12-11",
+      "threat_score": 9,
+      "title": "Palo Alto Networks PAN-OS SAML Flaw",
+      "summary": "An improper signature validation vulnerability in the SAML authentication feature allows unauthenticated attackers to disrupt firewalls or make unauthorized internal requests.",
+      "facts": {
+        "kev_added": "2026-12-10",
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "active",
+        "cvss": 8.3,
+        "epss": 0.016,
+        "articles": [
+          "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+          "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+          "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "first_seen_at": "2026-12-10",
+      "threat_score": 8,
+      "title": "Windows HTTP.sys 'IIS2Bleed'",
+      "summary": "An out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose sensitive information over a network.",
+      "facts": {
+        "kev_added": null,
+        "poc": true,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 7.5,
+        "epss": 0.129,
+        "articles": [
+          "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+          "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+          "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        ]
+      }
+    },
+    {
+      "cve": "CVE-2026-130807",
+      "first_seen_at": "2026-12-12",
+      "threat_score": 6,
+      "title": "Apache HTTP Server mod_ssl UAF",
+      "summary": "A use-after-free vulnerability in mod_ssl can lead to a process crash or potential remote code execution.",
+      "facts": {
+        "kev_added": null,
+        "poc": false,
+        "nuclei_template": false,
+        "ssvc_exploitation": "none",
+        "cvss": 9.8,
+        "epss": 0.013,
+        "articles": [
+          "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+        ]
+      }
+    }
+  ]
+}
